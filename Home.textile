@@ -1,4 +1,6 @@
 Welcome to the AWS_Tutorials wiki!
+> > 
+***
 
 mysql> DESCRIBE logs;
 +--------------------+--------------+------+-----+---------+-------+
@@ -467,3 +469,6 @@ mysql> SELECT count(*), substring(eventTime, 1, 13) as time FROM logs WHERE even
 |       16 | 2020-10-07T08 |
 +----------+---------------+
 117 rows in set (0.02 sec)
+
+***
+> 1. 
